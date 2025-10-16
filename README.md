@@ -1,5 +1,17 @@
 ## Hi there 👋
 
+My name is Symphony Veloz, and I am a Computer Science student at Oklahoma City University.
+
+
+###  Current Projects
+- JavaFX desktop applications  
+- Web pages using HTML/CSS  
+
+###  Currently Learning
+- Object-Oriented Design  
+- Web development frameworks  
+- Database management
+
 <!--
 **symphony407/symphony407** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
